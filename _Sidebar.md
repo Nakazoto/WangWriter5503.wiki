@@ -9,6 +9,7 @@
 * Printer
 * Monitor
 * Keyboard
+* Floppy Drive
 
 **Software**
 * Wangwriter OS
