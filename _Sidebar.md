@@ -1,7 +1,7 @@
 **[Home](https://github.com/Nakazoto/WangWriter5503/wiki)**
 
 **Hardware**
-* Processor Board
+* [Processor Board](https://github.com/Nakazoto/WangWriter5503/wiki/Processor-Board)
 * Memory and Video Board
 * Printer Board
 
