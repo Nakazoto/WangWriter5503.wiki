@@ -13,7 +13,10 @@
 **Software**
 * Wangwriter OS
 * CP/M
+* ROM Backups
 * Custom
+
+**Manuals**
 
 **Others**
 * Power Supply
