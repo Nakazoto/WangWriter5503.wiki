@@ -14,7 +14,7 @@
 **Software**
 * Wangwriter OS
 * CP/M
-* ROM Backups
+* [ROM Backups](https://github.com/Nakazoto/WangWriter5503/wiki/ROM-Backups)
 * [Custom Software](https://github.com/Nakazoto/WangWriter5503/wiki/Custom-Software)
 
 **Manuals**
