@@ -1,4 +1,5 @@
 **[Home](https://github.com/Nakazoto/WangWriter5503/wiki)**
+* [Specifications](https://github.com/Nakazoto/WangWriter5503/wiki/Specifications)
 
 **[Hardware](https://github.com/Nakazoto/WangWriter5503/wiki/Hardware)**
 * [Processor Board](https://github.com/Nakazoto/WangWriter5503/wiki/Processor-Board)
