@@ -99,7 +99,7 @@ Below is a list of specifications for the machine.
 > 50 F to 90 F (10 C to 32 C)
 
 > 20% to 80% relative humidity, noncondensing (recommended 35% to 65%)
-# Mini-Floppy Disk Drive
+### Mini-Floppy Disk Drive
 > Media..........................5 1/4 inch floppy diskette
 
 > Data Capacity..................320k bytes formatted
