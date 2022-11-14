@@ -7,4 +7,14 @@ The Wangwriter was a specialized word processor and printer combined into a sing
 
 Each aspect of the Wangwriter is covered in more detail on it's own page, linked below.
 
-LINKS TO EACH WANGWRITER PAGE
+[**Specifications**](https://github.com/Nakazoto/WangWriter5503/wiki/Specifications)
+
+[**Hardware**](https://github.com/Nakazoto/WangWriter5503/wiki/Hardware)
+
+[**Peripherals**](https://github.com/Nakazoto/WangWriter5503/wiki/Peripherals)
+
+[**Software**](https://github.com/Nakazoto/WangWriter5503/wiki/Software)
+
+[**Manuals**](https://github.com/Nakazoto/WangWriter5503/wiki/Manuals)
+
+[**Others**](https://github.com/Nakazoto/WangWriter5503/wiki/Others)
