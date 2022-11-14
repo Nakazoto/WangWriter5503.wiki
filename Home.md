@@ -7,14 +7,14 @@ The Wangwriter was a specialized word processor and printer combined into a sing
 
 Each aspect of the Wangwriter is covered in more detail on it's own page, linked below.
 
-[**Specifications**](https://github.com/Nakazoto/WangWriter5503/wiki/Specifications)
+[**Specifications**](https://github.com/Nakazoto/WangWriter5503/wiki/Specifications) - A list of specifications on the system attained from the manual.
 
-[**Hardware**](https://github.com/Nakazoto/WangWriter5503/wiki/Hardware)
+[**Hardware**](https://github.com/Nakazoto/WangWriter5503/wiki/Hardware) - A break down of the PCBs that are in the computer portion of the system.
 
-[**Peripherals**](https://github.com/Nakazoto/WangWriter5503/wiki/Peripherals)
+[**Peripherals**](https://github.com/Nakazoto/WangWriter5503/wiki/Peripherals) - Covers any peripherals that connect to the system, such as the monitor, printer, keyboard and floppy drive.
 
-[**Software**](https://github.com/Nakazoto/WangWriter5503/wiki/Software)
+[**Software**](https://github.com/Nakazoto/WangWriter5503/wiki/Software) - A list of known software for the machine, including the original OS as well as CP/M.
 
-[**Manuals**](https://github.com/Nakazoto/WangWriter5503/wiki/Manuals)
+[**Manuals**](https://github.com/Nakazoto/WangWriter5503/wiki/Manuals) - All manuals in PDF format.
 
-[**Others**](https://github.com/Nakazoto/WangWriter5503/wiki/Others)
+[**Others**](https://github.com/Nakazoto/WangWriter5503/wiki/Others) - Anything not covered by the above topics.
