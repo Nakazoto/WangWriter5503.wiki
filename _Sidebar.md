@@ -2,6 +2,7 @@
 * [Specifications](https://github.com/Nakazoto/WangWriter5503/wiki/Specifications)
 
 **[Hardware](https://github.com/Nakazoto/WangWriter5503/wiki/Hardware)**
+* [Functional Layout](https://github.com/Nakazoto/WangWriter5503/wiki/Functional-Layout)
 * [Processor Board](https://github.com/Nakazoto/WangWriter5503/wiki/Processor-Board)
 * [Memory and Video Board](https://github.com/Nakazoto/WangWriter5503/wiki/Memory-and-Video-Board)
 * [Printer Board](https://github.com/Nakazoto/WangWriter5503/wiki/Printer-Board)
