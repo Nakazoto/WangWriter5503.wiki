@@ -6,10 +6,18 @@ This PCB contains the main system memory as well as the video control circuit. T
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/MEM_Bot.jpg)
 
 # Memory Map
-Overview of the memory map
+The Memory is split up into four primary sections. From 8000 - BFFF is the paged memory area, this is where the expanded memory lies, and how they are achieving 96k of memory with only a 16-bit address bus.
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM_Addr.png)
 
 # MMIO Ports
-List of MMIO ports
+Below are the I/O Addresses and what their function is.
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MMIO1.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MMIO2.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MMIO3.png)
 
 # Schematics
 These are the official Wang schematics, provided by the [awesome Rich](https://ricapar.net/wang-writer-5503/).
