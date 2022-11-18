@@ -8,6 +8,8 @@ This board contains the main CPU for the entire system, as well as all logic for
 # Schematics
 These are the official Wang schematics, provided by the [awesome Rich](https://ricapar.net/wang-writer-5503/).
 
+All schematics are [available here in PDF format](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/Wang%20Writer%20Model%205503%20-%20Schematics.pdf).
+
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU1.png)
 
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU2.png)
