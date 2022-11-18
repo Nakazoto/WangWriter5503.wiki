@@ -1,5 +1,5 @@
 # Memory and Video Board
-Blurb
+This PCB contains the main system memory as well as the video control circuit. The main memory is composed of AM9016 DRAM chips, totaling 96k of memory. The video circuit contains it's own, separate 16k of DRAM built from D2114 chips. The video circuit also contains a the character generator ROM as well as a TMS9927 CRT controller chip for interfacing with the monitor. 
 
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/MEM_Top.jpg)
 
@@ -11,8 +11,20 @@ Overview of the memory map
 # MMIO Ports
 List of MMIO ports
 
-# Video Controller
-Info on Video portion of board
-
 # Schematics
-There are no known schematics for this board as yet.
+These are the official Wang schematics, provided by the [awesome Rich](https://ricapar.net/wang-writer-5503/).
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM1.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM2.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM3.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM4.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM5.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/MEM6.png)
+
+# ROM Backup
+[MCM2708 - Character Generator ROM](https://github.com/Nakazoto/WangWriter5503/blob/main/ROM/MM2708C.BIN)
