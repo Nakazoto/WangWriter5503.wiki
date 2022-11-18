@@ -6,8 +6,10 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/SystemDiagram.png)
 
 # [Processor Board](https://github.com/Nakazoto/WangWriter5503/wiki/Processor-Board)
-
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/CPU_Top.jpg)
 
 # [Memory and Video Board](https://github.com/Nakazoto/WangWriter5503/wiki/Memory-and-Video-Board)
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/MEM_Top.jpg)
 
 # [Printer Board](https://github.com/Nakazoto/WangWriter5503/wiki/Printer-Board)
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/PRT_Top.jpg)
