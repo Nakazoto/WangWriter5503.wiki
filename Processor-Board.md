@@ -1,16 +1,19 @@
 # Processor Board
-Blurb
+This board contains the main CPU for the entire system, as well as all logic for control of the disk drive(s). The board can support up to two floppy drives, and indeed some models of Wangwriter came equipped with two floppy drives. This particular model, however, is a single floppy model. The CPU is a Z80 made by MOSTEK. It is accompanied by a Z80 CTC and PIO as well. An Intel P8272 handles communication with the floppy drive(s), and a CDP1854 UART handles communication with the keyboard.
 
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/CPU_Top.jpg)
 
 ![](https://github.com/Nakazoto/WangWriter5503/blob/main/PCBs/CPU_Bot.jpg)
 
-# The Z80 Trifecta
-Info on Z80 CPU, CTC, PIO
-
-# The Floppy Controller
-Info on that one Intel Chip
-
 # Schematics
-There are no known schematics for this board as yet.
+These are the official Wang schematics, provided by the [awesome Rich](https://ricapar.net/wang-writer-5503/).
 
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU1.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU2.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU3.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU4.png)
+
+![](https://github.com/Nakazoto/WangWriter5503/blob/main/Schematics/CPU5.png)
