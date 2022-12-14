@@ -14,7 +14,7 @@
 * Floppy Drive
 
 **Software**
-* Wangwriter OS
+* [Wangwriter OS](https://github.com/Nakazoto/WangWriter5503/wiki/Wangwriter-OS)
 * CP/M
 * [ROM Backups](https://github.com/Nakazoto/WangWriter5503/wiki/ROM-Backups)
 * [Custom Software](https://github.com/Nakazoto/WangWriter5503/wiki/Custom-Software)
